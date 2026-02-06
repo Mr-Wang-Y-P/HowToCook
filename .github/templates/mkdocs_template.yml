@@ -82,6 +82,7 @@ plugins:
 
 nav:
   - README.md
+  - 厨房小助手: kitchen-assistant.md
   - 做菜之前:
 {{before}}
   - 菜谱:
